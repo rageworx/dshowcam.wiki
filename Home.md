@@ -7,4 +7,4 @@
  * Not for other, because there's libuvc !
 
 ## Usage
- * [Capturing images](captureimagescode)
+ * [Capturing images](Capture-an-image-code-example)
