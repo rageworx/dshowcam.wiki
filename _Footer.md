@@ -1,0 +1,1 @@
+(C)2018, libdshowcam/dshowcam by rageworx@gmail.com, Raphael Kim
