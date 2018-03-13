@@ -1,0 +1,7 @@
+# What is (lib)dshowcam ?
+
+(lib)dshowCam is a simplified library helps to use USB camera with complicated DirectShow.
+
+## Target
+ * Windows platfrom users.
+ * Not for other, because there's libuvc !
