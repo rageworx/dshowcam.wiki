@@ -5,3 +5,6 @@
 ## Target
  * Windows platfrom users.
  * Not for other, because there's libuvc !
+
+## Usage
+ * [Capturing images](captureimagescode)
